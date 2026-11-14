@@ -3,7 +3,7 @@ Code and results for:
 > Çakır M. *Can audible cutting sound replace a force dynamometer for surface roughness prediction?
 > A leakage-free sensor ablation study with explainable machine learning and an open-source R-Shiny
 > tool for longitudinal turning of C45E steel.* Submitted to PeerJ Computer Science.
-Archived version: ![DOI](https://zenodo.org/records/24232327)
+Archived version: https://zenodo.org/records/24232327
 Contents
 Path	Purpose
 `R/pipeline.R`	Analysis engine: data loading, in-fold feature selection, six learners, repeated k-fold CV, corrected resampled t-test, DALEX explanations, figures
