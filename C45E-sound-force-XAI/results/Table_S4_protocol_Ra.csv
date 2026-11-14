@@ -1,0 +1,29 @@
+"target","protocol","Scenario","Algorithm","RMSE_mean","RMSE_sd","R2_mean"
+"Ra","sound features selected on all trials (leaky)","S1","MLR",0.139608658229455,0.0271614981960444,0.970153365115382
+"Ra","sound features selected on all trials (leaky)","S1","SVR (RBF)",0.0651915665301352,0.0139616774530904,0.993515323263847
+"Ra","sound features selected on all trials (leaky)","S1","KNN",0.171644710321367,0.0361075604534797,0.9555465505132
+"Ra","sound features selected on all trials (leaky)","S1","Random Forest",0.0702707099187311,0.0251590006464889,0.991798850058211
+"Ra","sound features selected on all trials (leaky)","S1","XGBoost",0.0691547769376764,0.0221353758455783,0.992411665057201
+"Ra","sound features selected on all trials (leaky)","S1","ANN (MLP)",0.0664682496554612,0.0219532304205791,0.992802693852235
+"Ra","sound features selected on all trials (leaky)","S2","MLR",0.138463689201089,0.0282242053573189,0.970498433697553
+"Ra","sound features selected on all trials (leaky)","S2","SVR (RBF)",0.0749821238680616,0.0216849760620256,0.991120512545519
+"Ra","sound features selected on all trials (leaky)","S2","KNN",0.211284328894211,0.0534215786569134,0.931561808009868
+"Ra","sound features selected on all trials (leaky)","S2","Random Forest",0.102604923528957,0.0444865045420151,0.980427320322161
+"Ra","sound features selected on all trials (leaky)","S2","XGBoost",0.0962954238323773,0.0311533765235071,0.984405469891832
+"Ra","sound features selected on all trials (leaky)","S2","ANN (MLP)",0.0776953025278425,0.02659353056707,0.990160693367329
+"Ra","sound features selected on all trials (leaky)","S3","MLR",0.130113170512001,0.0266519422772211,0.973508737284527
+"Ra","sound features selected on all trials (leaky)","S3","SVR (RBF)",0.121776130219006,0.0387489764977644,0.976069910100837
+"Ra","sound features selected on all trials (leaky)","S3","KNN",0.320060282947362,0.0866040657616469,0.842126923152201
+"Ra","sound features selected on all trials (leaky)","S3","Random Forest",0.0918099494143506,0.0277026844878231,0.986302892473843
+"Ra","sound features selected on all trials (leaky)","S3","XGBoost",0.116677709542095,0.031922290930681,0.978591490676392
+"Ra","sound features selected on all trials (leaky)","S3","ANN (MLP)",0.118848063889031,0.0379094014692951,0.976905924664217
+"Ra","sound features selected on all trials (leaky)","S4","MLR",0.134561844125522,0.0264189457366523,0.972072175105769
+"Ra","sound features selected on all trials (leaky)","S4","SVR (RBF)",0.122418807851111,0.0393046504509025,0.975853619021144
+"Ra","sound features selected on all trials (leaky)","S4","KNN",0.290460982219713,0.0623917505585502,0.874030396476617
+"Ra","sound features selected on all trials (leaky)","S4","Random Forest",0.114963569405733,0.0437762368333536,0.976464881064662
+"Ra","sound features selected on all trials (leaky)","S4","XGBoost",0.107781617629661,0.0355485587274595,0.980762693109583
+"Ra","sound features selected on all trials (leaky)","S4","ANN (MLP)",0.112068609236218,0.0379029277021008,0.979400734500779
+"Ra","random forest with default mtry = floor(p/3)","S1","Random Forest",0.329910612072841,0.0605001995776025,0.84080242047544
+"Ra","random forest with default mtry = floor(p/3)","S2","Random Forest",0.147545332327225,0.0381119465063784,0.96609021006578
+"Ra","random forest with default mtry = floor(p/3)","S3","Random Forest",0.25299201313298,0.0855796857707931,0.899055877679172
+"Ra","random forest with default mtry = floor(p/3)","S4","Random Forest",0.174807271753326,0.0535799173987637,0.951787229630242

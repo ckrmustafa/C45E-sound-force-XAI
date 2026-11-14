@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "C45E-sound-force-XAI: leakage-free sensor ablation and explainable ML for surface roughness in turning"
+version: 1.0.0
+date-released: 2026-11-13
+license: MIT
+authors:
+  - family-names: "Çakır"
+    given-names: "Mustafa"
+    affiliation: "İskenderun Technical University"
+    email: "mustafa.cakir@iste.edu.tr"
+repository-code: "https://github.com/ckrmustafa/C45E-sound-force-XAI"
+keywords: [surface roughness, turning, cutting sound, cutting force, sensor fusion, explainable AI, nested cross-validation, R Shiny]
+references:
+  - type: dataset
+    title: "Sound, surface roughness and cutting force components in longitudinal turning of C45 steel at different cutting regimes (Version 2)"
+    authors:
+      - family-names: Mitrović
+        given-names: Vladimir
+      - family-names: Trifunović
+        given-names: Milan
+      - family-names: Janković
+        given-names: Predrag
+      - family-names: Madić
+        given-names: Miloš
+      - family-names: Zdravković
+        given-names: Milan
+    doi: 10.17632/y89s8vn8r4.2
+    year: 2026

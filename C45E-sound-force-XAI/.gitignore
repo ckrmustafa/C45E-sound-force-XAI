@@ -1,0 +1,5 @@
+datasets/*.csv
+.Rhistory
+.RData
+.Rproj.user/
+results_DEMO_NOT_FOR_PUBLICATION/
